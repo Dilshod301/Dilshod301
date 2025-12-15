@@ -3,7 +3,7 @@
 <h1 align="center">Hi 👋 I'm Dilshod Murodov Solijon o‘g‘li</h1>
 <h3 align="center">A passionate Software Engineer from Uzbekistan</h3>
 
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/74038190/212749443-0810e511-4f46-4492-96aa-3c110d7bc41a.gif">
 
 ![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=DilshodMurodov.DilshodMurodov&left_text=My%20Page%20Visitors)
 
