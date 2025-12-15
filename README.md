@@ -1,4 +1,4 @@
-![logo](https://github.com/UzJaFaR-13/UzJaFaR-13/blob/main/Github-Banner.png)
+![logo]([https://github.com/UzJaFaR-13/UzJaFaR-13/blob/main/Github-Banner.png](https://github.com/Dilshod301/Dilshod301/blob/main/photo_2025-12-15_12-15-58.jpg)
 
 <h1 align="center">Hi 👋 I'm Dilshod Murodov Solijon o‘g‘li</h1>
 <h3 align="center">A passionate Software Engineer from Uzbekistan</h3>
