@@ -37,6 +37,8 @@
 
 <h3 align="left">Languages and Tools:</h3>
 
+<img align="right" alt="coding" width="400" src="[https://user-images.githubusercontent.com/74038190/212749443-0810e511-4f46-4492-96aa-3c110d7bc41a.gif](https://private-user-images.githubusercontent.com/74038190/290078797-bea7769e-cd87-495f-ad0e-04ddfbb73091.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjU3OTAxNDAsIm5iZiI6MTc2NTc4OTg0MCwicGF0aCI6Ii83NDAzODE5MC8yOTAwNzg3OTctYmVhNzc2OWUtY2Q4Ny00OTVmLWFkMGUtMDRkZGZiYjczMDkxLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEyMTUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMjE1VDA5MTA0MFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTM3MDJmMmM0MmU1YWE3ZjkyOGJhNTYwOTMyNjU0M2M0OWM2MzI5ODhmYjA3MjMzNTBmMmU1NGRlN2NiN2ZjZGMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.pKLI3nAJ-bMIrWoxuLb26c5B9L8yyp2F7ebDXz4v2CU)">
+
 [![My Skills](https://skillicons.dev/icons?i=docker,js,vite,vue,pinia,redis,postgres,mongodb,symfony,react,bash,powershell,vim,bootstrap,css,figma,git,github,gitlab,gmail,gulp,html,htmx,jest,mysql,netlify,nodejs,npm,php,phpstorm,ps,ae,pr,ai,sass,tailwind,jquery,stackoverflow,arch,ubuntu,kali,debian,linux,redhat,windows&perline=15)](https://skillicons.dev)
 
 <picture>
